@@ -1,14 +1,12 @@
 # Hi, I'm Kairav
 
-I'm an ECE undergrad at DJ Sanghvi College of Engineering, Mumbai, currently preparing for GATE ECE.
+I'm an ECE undergrad at DJ Sanghvi College of Engineering, Mumbai.
 
 ## What I'm working on
 
 I've been learning C programming from the ground up — core language fundamentals, recursion, and general problem-solving. I practice using VS Code and Code::Blocks, and solve problems on HackerRank alongside my own projects.
 
 I'm also getting into Verilog RTL design, building combinational and sequential digital circuits, and simulating them in Xilinx Vivado and Icarus Verilog.
-
-Right now I'm also self-studying for GATE ECE, going through core subjects like Signals and Systems, Digital Electronics, and Networks.
 
 ## Repositories
 

@@ -1,25 +1,44 @@
-# Hi, I'm Kairav
+# Hi, I'm Kairav Singhal
 
-I'm an ECE undergrad at DJ Sanghvi College of Engineering, Mumbai.
+Third-year Electronics and Telecommunication Engineering undergraduate at **Dwarkadas J. Sanghvi College of Engineering, Mumbai (DJSCE'28)**, pursuing **VLSI Honors**.
 
-## What I'm working on
+I'm interested in digital hardware design, RTL development and semiconductor technologies. I enjoy working on digital design projects, learning hardware description languages and exploring practical aspects of VLSI design.
 
-I've been learning C programming from the ground up — core language fundamentals, recursion, and general problem-solving. I practice using VS Code and Code::Blocks, and solve problems on HackerRank alongside my own projects.
+## Technical Skills
 
-I'm also getting into Verilog RTL design, building combinational and sequential digital circuits, and simulating them in Xilinx Vivado and Icarus Verilog.
+- **HDL:** Verilog
+- **Digital Design:** Combinational Logic, Sequential Logic, Finite State Machines (FSMs), RTL Design
+- **Tools:** Xilinx Vivado, Icarus Verilog, GTKWave
+- **Programming:** C, Python (Basic)
 
-## Repositories
+## Projects
 
-Verilog-RTL-Design — RTL designs with schematic and simulated waveform for each project
-https://github.com/KairavS076/Verilog-RTL-Design
+**Verilog RTL Design**
 
-C-Programming-Journey — C fundamentals, a complete project, and HackerRank practice
-https://github.com/KairavS076/C-Programming-Journey
+Hands-on implementations of digital circuits using different Verilog modelling styles, including:
 
-## Tools I use
+- 2:1, 4:1 and 8:1 Multiplexers
+- Half Adders, Full Adders and Ripple Carry Adder
+- Comparators and Binary-to-Gray Converters
+- Traffic Light Controller using FSM
 
-C, Verilog HDL, VS Code, Code::Blocks, Xilinx Vivado, Icarus Verilog and GitHub
+[Explore Verilog Projects](https://github.com/KairavS076/Verilog-RTL-Design)
 
-## Reach me
+## Open-Source Contribution
 
-kairavsinghal06@gmail.com
+**RTLCopilot – CORDIC Vector Rotation Block**
+
+Contributed a CORDIC vector rotation block to the RTLCopilot open-source project.
+
+[View Merged Pull Request #10](https://github.com/rtlcopilot/RTLCopilot/pull/10)
+
+## Leadership & Activities
+
+**Technical Head – DJS VLSI MicroMinds**
+
+Involved in technical activities and initiatives within the college's VLSI community.
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/kairav-singhal-9ba599377/)
+- [GitHub](https://github.com/KairavS076)

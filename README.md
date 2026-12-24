@@ -13,7 +13,7 @@ I'm interested in digital hardware design, RTL development and semiconductor tec
 
 ## Projects
 
-**Verilog RTL Design**
+### 1. Verilog RTL Design
 
 Hands-on implementations of digital circuits using different Verilog modelling styles, including:
 
@@ -24,11 +24,20 @@ Hands-on implementations of digital circuits using different Verilog modelling s
 
 [Explore Verilog Projects](https://github.com/KairavS076/Verilog-RTL-Design)
 
+### 2. Modular RISC-V RV32I Processor
+
+Developing a modular RISC-V RV32I processor using Verilog HDL.
+
+- Completed the Program Counter (PC) block.
+- Organized RTL, testbench, schematic and simulation documentation.
+
+[Explore RISC-V Project](https://github.com/KairavS076/Verilog-RTL-Design/tree/main/Projects/RISC_V_RV32I_Processor)
+
 ## Open-Source Contribution
 
-**RTLCopilot – CORDIC Vector Rotation Block**
+### RTLCopilot – CORDIC Vector Rotation Block
 
-Contributed a CORDIC vector rotation block to the RTLCopilot open-source project.
+Contributed a CORDIC vector rotation block to the RTLCopilot open-source project. The contribution was reviewed and merged.
 
 [View Merged Pull Request #10](https://github.com/rtlcopilot/RTLCopilot/pull/10)
 

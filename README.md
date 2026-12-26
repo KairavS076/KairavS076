@@ -13,25 +13,36 @@ I'm interested in digital hardware design, RTL development and semiconductor tec
 
 ## Projects
 
-### 1. Verilog RTL Design
+### 1. Modular RISC-V RV32I Processor
+
+Developing a modular RISC-V RV32I processor using Verilog HDL.
+
+**Completed and verified modules:**
+- Program Counter (PC)
+- Instruction Memory
+
+Each completed module includes its RTL implementation, dedicated testbench, simulation results, schematic and documentation.
+
+[Explore RISC-V Project](https://github.com/KairavS076/Verilog-RTL-Design/tree/main/Projects/RISC_V_RV32I_Processor)
+
+### 2. Traffic Light Controller using FSM
+
+Designed an FSM-based traffic light controller using Verilog HDL.
+
+- Implemented state transitions and output control logic.
+- Developed a testbench and performed simulation using Xilinx Vivado.
+
+[Explore Verilog Projects](https://github.com/KairavS076/Verilog-RTL-Design)
+
+### 3. Digital System Design
 
 Hands-on implementations of digital circuits using different Verilog modelling styles, including:
 
 - 2:1, 4:1 and 8:1 Multiplexers
 - Half Adders, Full Adders and Ripple Carry Adder
 - Comparators and Binary-to-Gray Converters
-- Traffic Light Controller using FSM
 
 [Explore Verilog Projects](https://github.com/KairavS076/Verilog-RTL-Design)
-
-### 2. Modular RISC-V RV32I Processor
-
-Developing a modular RISC-V RV32I processor using Verilog HDL.
-
-- Completed the Program Counter (PC) block.
-- Organized RTL, testbench, schematic and simulation documentation.
-
-[Explore RISC-V Project](https://github.com/KairavS076/Verilog-RTL-Design/tree/main/Projects/RISC_V_RV32I_Processor)
 
 ## Open-Source Contribution
 
@@ -43,9 +54,9 @@ Contributed a CORDIC vector rotation block to the RTLCopilot open-source project
 
 ## Leadership & Activities
 
-**Technical Head – DJS VLSI MicroMinds**
+**Technical Head – DJS VLSI MicroMinds (July 2026 – December 2026)**
 
-Involved in technical activities and initiatives within the college's VLSI community.
+Contributed to technical activities and initiatives within the college's VLSI community.
 
 ## Connect With Me
 
